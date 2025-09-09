@@ -1,0 +1,27 @@
+body {
+    font-family: Tahoma;
+    background-color: rgb(252, 254, 255);
+    direction: rtl;
+}
+
+.header {
+    background-color: rgb(236, 210, 155);
+    color: rgb(20, 1, 1);
+    text-align: center;
+}
+
+.section {
+    background-color: rgb(248, 250, 206);
+    text-align: center;
+}
+
+.footer {
+    background-color: rgb(1, 19, 20);
+    color: rgb(254, 247, 247);
+    text-align: center;
+}
+
+img {
+    width: 300px;
+    height: 200px;
+}
